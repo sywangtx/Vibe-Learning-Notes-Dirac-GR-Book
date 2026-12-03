@@ -82,7 +82,7 @@ $$
 • Master tensor definition (3.6): Any multi-index object is a tensor if every upstairs index transforms with $`x_{,\text{old}}^{\text{new}}`$ (like (3.2)) and every downstairs index transforms with $`x_{,\text{new}}^{\text{old}}`$ (like (3.5)):
 
 $$
-T_{\;\;\;\;\;\gamma ^{\prime}}^{\alpha ^{\prime}\beta ^{\prime}}=x_{,\lambda}^{\alpha ^{\prime}}\,x_{,\mu}^{\beta ^{\prime}}\,x_{,\gamma ^{\prime}}^{\nu}\,T_{\;\;\;\nu}^{\lambda \mu}\qquad (3.6)
+T_{\gamma ^{\prime}}^{\alpha ^{\prime}\beta ^{\prime}}=x_{,\lambda}^{\alpha ^{\prime}}\,x_{,\mu}^{\beta ^{\prime}}\,x_{,\gamma ^{\prime}}^{\nu}\,T_{\nu}^{\lambda \mu}\qquad (3.6)
 $$
 
 4. Two Crucial Payoffs at the Bottom of Page 7: Equation (3.7)

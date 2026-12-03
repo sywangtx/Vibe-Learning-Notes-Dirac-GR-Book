@@ -43,7 +43,7 @@ No—$A^{\mu}$ and $B^{\mu}$ are 4-component vectors (1D arrays of four numbers)
 
 What $A^{\mu}$ and $B^{\mu}$ Actually Are
 
-• Each is a list of 4 numbers. Just like a regular 3D spatial vector has three components $(v_x, v_y, v_z)$, a 4-vector in relativity has four components labeled by $\mu = 0, 1, 2, 3$:
+• Each is a list of 4 numbers. Just like a regular 3D spatial vector has three components $`(v_x, v_y, v_z)`$, a 4-vector in relativity has four components labeled by $\mu = 0, 1, 2, 3$:
 
 $$
 A^{\mu}=(A^{0},A^{1},A^{2},A^{3})\quad \text{and}\quad B^{\mu}=(B^{0},B^{1},B^{2},B^{3})
@@ -55,7 +55,7 @@ $$
 A=\left(\begin{matrix}A^{0}\\ A^{1}\\ A^{2}\\ A^{3}\end{matrix}\right)
 $$
 
-(For example, the 4-momentum of a particle is $p^\mu = (E, p_x, p_y, p_z)$, and the 4-displacement is $dx^\mu = (dt, dx, dy, dz)$.)
+(For example, the 4-momentum of a particle is $`p^\mu = (E, p_x, p_y, p_z)`$, and the 4-displacement is $dx^\mu = (dt, dx, dy, dz)$.)
 
 What Equations (1.2) and (1.3) Do with Them
 
@@ -73,7 +73,7 @@ $$
 
 (Matrices don't show up until equation (1.5) on page 2, where Dirac multiplies $A^{\mu}$ and $B^{\nu}$ with two different indices $\mu$ and $\nu$ to get $4 \times 4 = 16$ numbers—a rank-2 tensor.)
 If that clears up $A^{\mu}$ and $B^{\mu}$, let me know if you'd like to:
-• Check equation (1.4) and see how lowering the index turns $(A, B)$ into the compact sum $A_{\mu}B^{\mu}$
+• Check equation (1.4) and see how lowering the index turns $(A, B)$ into the compact sum $`A_{\mu}B^{\mu}`$
 • Or move straight into equation (1.5) where two-index tensors (the $4 \times 4$ grid of 16 components) first appear
 
 
@@ -111,8 +111,8 @@ $$
 (A,B)=A_{\mu}B^{\mu}
 $$
 
-• Symmetry check: Because minus signs work identically whether you attach them to $A$ or to $B$, $A_\mu B^\mu = A^\mu B_\mu$.
-• Stop and smell the roses: Notice why Dirac insists on contravariant (upstairs) vs. covariant (downstairs) vectors on page 2. Under a Lorentz boost (mixing time $x^{0}$ and space $x^{1}$), $A^{0}$ and $A^{1}$ transform with one set of signs, while $A_{0}$ and $A_{1}$ transform with the opposite relative sign so that $A_{\mu}B^{\mu}$ stays completely unchanged!
+• Symmetry check: Because minus signs work identically whether you attach them to $A$ or to $B$, $`A_\mu B^\mu = A^\mu B_\mu`$.
+• Stop and smell the roses: Notice why Dirac insists on contravariant (upstairs) vs. covariant (downstairs) vectors on page 2. Under a Lorentz boost (mixing time $x^{0}$ and space $x^{1}$), $A^{0}$ and $A^{1}$ transform with one set of signs, while $`A_{0}`$ and $`A_{1}`$ transform with the opposite relative sign so that $`A_{\mu}B^{\mu}`$ stays completely unchanged!
 
 2. Equation (1.5): Moving from 4-Component Vectors to 16-Component Tensors (Matrices)
 
@@ -136,9 +136,9 @@ $$
 
 • The payoff: Because each piece $A^{\mu}B^{\nu}$ transforms cleanly under a coordinate change, their sum $T^{\mu \nu}$ transforms the exact same way—giving you a general 16-component tensor.
 • Lowering indices on $T^{\mu \nu}$: You apply the exact same sign rule from (1.4) to whichever index you push downstairs:
-	• Lowering $\nu$ (giving $T_{\ \nu}^{\mu}$) flips the signs of columns $\nu = 1, 2, 3$.
-	• Lowering $\mu$ (giving $T_{\mu \nu}$) flips the signs of rows $\mu = 1, 2, 3$.
-• Contraction ($T_{\ \mu}^{\mu}$): Setting $\nu = \mu$ in $T_{\ \nu}^{\mu}$ means summing the diagonal of that $4 \times 4$ grid (taking the trace):
+	• Lowering $\nu$ (giving $`T_{\ \nu}^{\mu}`$) flips the signs of columns $\nu = 1, 2, 3$.
+	• Lowering $\mu$ (giving $`T_{\mu \nu}`$) flips the signs of rows $\mu = 1, 2, 3$.
+• Contraction ($`T_{\ \mu}^{\mu}`$): Setting $\nu = \mu$ in $`T_{\ \nu}^{\mu}`$ means summing the diagonal of that $4 \times 4$ grid (taking the trace):
 
 $$
 T_{\ \mu}^{\mu}=T_{\ 0}^{0}+T_{\ 1}^{1}+T_{\ 2}^{2}+T_{\ 3}^{3}=T^{00}-T^{11}-T^{22}-T^{33}
@@ -146,7 +146,7 @@ $$
 
 which reduces the 16-component tensor back down to 1 invariant scalar.
 If everything on pages 1–2 feels solid now, let me know if you want to:
-• Unpack Section 2 (Oblique Axes) at the bottom of page 3—specifically how $g_{\mu \nu}$ emerges and how Dirac proves $g_{\mu\nu} A^\mu B^\nu$ is invariant
+• Unpack Section 2 (Oblique Axes) at the bottom of page 3—specifically how $`g_{\mu \nu}`$ emerges and how Dirac proves $`g_{\mu\nu} A^\mu B^\nu`$ is invariant
 • Or move ahead to upload the next pages of Dirac's book when you're ready
 
 
@@ -168,7 +168,7 @@ $$
 A^{\prime \mu}=\frac{\partial x^{\prime \mu}}{\partial x^{\nu}}A^{\nu}
 $$
 
-• Covariant ($A_{\mu}$, downstairs) — transforms with ("co") the coordinate unit: Suppose a temperature gradient is 10 degrees per foot. In 2-foot units, the gradient becomes 20 degrees per 2-foot unit ($A'_\mu = 2 A_\mu$). It transforms like a partial derivative $\frac{\partial \phi}{\partial x^{\mu}}$ (the inverse Jacobian):
+• Covariant ($`A_{\mu}`$, downstairs) — transforms with ("co") the coordinate unit: Suppose a temperature gradient is 10 degrees per foot. In 2-foot units, the gradient becomes 20 degrees per 2-foot unit ($`A'_\mu = 2 A_\mu`$). It transforms like a partial derivative $\frac{\partial \phi}{\partial x^{\mu}}$ (the inverse Jacobian):
 
 $$
 A_{\mu}^{\prime}=\frac{\partial x^{\nu}}{\partial x^{\prime \mu}}A_{\nu}
@@ -183,7 +183,7 @@ $$
 A^{\prime 0}=\gamma (A^{0}-vA^{1}),\qquad A^{\prime 1}=\gamma (A^{1}-vA^{0})
 $$
 
-• Covariant components ($A_0, A_1$) transform with a plus sign (because $A_1 = -A^1$):
+• Covariant components ($`A_0, A_1`$) transform with a plus sign (because $`A_1 = -A^1`$):
 
 $$
 A_{0}^{\prime}=\gamma (A_{0}+vA_{1}),\qquad A_{1}^{\prime}=\gamma (A_{1}+vA_{0})
@@ -193,7 +193,7 @@ Notice that both sets of components change during the boost—neither stays fixe
 
 3. What Does Stay Completely Unchanged?
 
-The inner product $A_{\mu}B^{\mu}$ (or the geometric arrow itself, $A^\mu \vec{e}_\mu$) is what stays completely invariant! Because $A_{\mu}$ transforms with the inverse matrix of $B^{\mu}$, their changes cancel out identically:
+The inner product $`A_{\mu}B^{\mu}`$ (or the geometric arrow itself, $`A^\mu \vec{e}_\mu`$) is what stays completely invariant! Because $`A_{\mu}`$ transforms with the inverse matrix of $B^{\mu}$, their changes cancel out identically:
 
 $$
 A_{\mu}^{\prime}B^{\prime \mu}=A_{\mu}B^{\mu}
@@ -201,7 +201,7 @@ $$
 
 (In our ruler analogy: $2 \times \frac{1}{2} = 1$.)
 If that distinction between contravariant, covariant, and invariant clicks now, let me know if you'd like to:
-See how this exact same distinction generalizes to curved coordinates in Section 2 & 3Or jump into Section 2 (Oblique Axes) on page 3 where Dirac introduces $g_{\mu \nu}$
+See how this exact same distinction generalizes to curved coordinates in Section 2 & 3Or jump into Section 2 (Oblique Axes) on page 3 where Dirac introduces $`g_{\mu \nu}`$
 
 
 ---
@@ -241,7 +241,7 @@ Physical Meaning
 • Dirac uses this sum purely as a clever trick to prove how $T^{\mu \nu}$ transforms: since you already know how each vector $A^\mu, B^\nu, A'^\mu, B'^\nu$ transforms under a coordinate change, you immediately know how their sum $T^{\mu \nu}$ transforms!
 If that clears up the primes in (1.5), let me know if you'd like to:
 • Walk through the rest of page 2 (index contraction and the "balancing of suffixes" rules)
-• Or look at Section 2 (Oblique Axes) on page 3 where $g_{\mu \nu}$ makes its debut
+• Or look at Section 2 (Oblique Axes) on page 3 where $`g_{\mu \nu}`$ makes its debut
 
 
 ---
@@ -259,7 +259,7 @@ One Tiny Caveat to Keep in Mind
 • Why Dirac defines $T^{\mu \nu}$ this way: Rather than starting with a bulky double-matrix transformation law $T'^{\mu\nu} = \frac{\partial x'^\mu}{\partial x^\alpha}\frac{\partial x'^\nu}{\partial x^\beta} T^{\alpha\beta}$, Dirac builds $T^{\mu \nu}$ out of vector pairs so that its transformation rule and index-lowering behavior follow automatically from what he just proved for single vectors in (1.1)–(1.4).
 If you feel solid on (1.5) now, let me know if you'd like to:
 • Check the index balancing and contraction rules on the second half of page 2
-• Or move straight into Section 2 (Oblique Axes) on page 3 where $g_{\mu \nu}$ is introduced
+• Or move straight into Section 2 (Oblique Axes) on page 3 where $`g_{\mu \nu}`$ is introduced
 
 
 ---
@@ -273,7 +273,7 @@ Here is why Dirac calls Section 1 "Special Relativity" and how those two ideas l
 
 1. Where the Speed of Light Factors In
 
-In classical Newtonian mechanics, time ($dt$) and 3D spatial distance ($dx^2 + dy^2 + dz^2$) are separately invariant under coordinate changes. That allows velocities to add linearly ($v_{\text{total}} = v + c$), meaning the speed of light would change for a moving observer.
+In classical Newtonian mechanics, time ($dt$) and 3D spatial distance ($dx^2 + dy^2 + dz^2$) are separately invariant under coordinate changes. That allows velocities to add linearly ($`v_{\text{total}} = v + c`$), meaning the speed of light would change for a moving observer.
 Special relativity replaces those two separate invariants with one combined 4D spacetime invariant:
 
 $$
@@ -289,14 +289,14 @@ Dirac includes one crucial phrase in the paragraph just above equation (1.1):
 "The laws of special relativity allow us to make linear nonhomogeneous transformations of the coordinates, resulting in linear homogeneous transformations of the $dx^{\mu}$."
 That single word—linear—is the dividing line between Special and General Relativity:
 • Special Relativity (Section 1): You are restricted to straight-line inertial frames (Lorentz transformations + constant shifts). Because the transformations are linear, the coefficients in front of $(dx^0)^2, (dx^1)^2, (dx^2)^2, (dx^3)^2$ stay fixed as $(+1, -1, -1, -1)$ everywhere in spacetime, and tensors transform globally with constant matrices.
-• General Relativity (Section 3 onward): You allow arbitrary nonlinear, curved coordinate transformations (accelerating frames and gravitational fields). Once transformations become nonlinear, those fixed $(+1, -1, -1, -1)$ signs turn into position-dependent functions $g_{\mu\nu}(x)$—and you need Dirac's tensor machinery from Section 1 to keep the laws of physics intact.
+• General Relativity (Section 3 onward): You allow arbitrary nonlinear, curved coordinate transformations (accelerating frames and gravitational fields). Once transformations become nonlinear, those fixed $(+1, -1, -1, -1)$ signs turn into position-dependent functions $`g_{\mu\nu}(x)`$—and you need Dirac's tensor machinery from Section 1 to keep the laws of physics intact.
 
 3. Why Dirac Starts Here
 
 Dirac is setting up a clean, three-step staircase:
 1. Section 1 (Special Relativity): Build tensor algebra in flat spacetime with fixed $(+1, -1, -1, -1)$ signs.
-2. Section 2 (Oblique Axes): Keep spacetime flat (linear transformations), but tilt the axes so the metric becomes a general constant matrix $g_{\mu \nu}$.
-3. Section 3 (Curvilinear Coordinates): Allow curved axes (nonlinear transformations) so $g_{\mu\nu}(x)$ varies from point to point—and suddenly you have arrived at General Relativity!
+2. Section 2 (Oblique Axes): Keep spacetime flat (linear transformations), but tilt the axes so the metric becomes a general constant matrix $`g_{\mu \nu}`$.
+3. Section 3 (Curvilinear Coordinates): Allow curved axes (nonlinear transformations) so $`g_{\mu\nu}(x)`$ varies from point to point—and suddenly you have arrived at General Relativity!
 If that connects the big picture for Section 1, let me know if you'd like to:
 Walk through Section 2 (Oblique Axes) at the bottom of page 3 to see step 2 of Dirac's staircaseOr look closely at the index balancing rules at the top of page 3 before moving on
 
@@ -328,7 +328,7 @@ $$
 x^{\prime \mu}=\Lambda _{\ \nu}^{\mu}x^{\nu}+a^{\mu}
 $$
 
-• Linear: Each new coordinate $x^{\prime \mu}$ depends only on the first power of the old coordinates $x^{\nu}$ (no $x^{2}$ or $\sin x$ terms), with constant coefficients $\Lambda _{\ \nu}^{\mu}$.
+• Linear: Each new coordinate $x^{\prime \mu}$ depends only on the first power of the old coordinates $x^{\nu}$ (no $x^{2}$ or $\sin x$ terms), with constant coefficients $`\Lambda _{\ \nu}^{\mu}`$.
 • Nonhomogeneous: The constant shift $a^{\mu}$ lets you move the origin of your clock or ruler anywhere you like.
 • Homogeneous for displacements ($dx^{\mu}$): When you take the difference between two nearby points $x^{\mu}$ and $x^\mu + dx^\mu$, the constant shift $a^{\mu}$ cancels out completely, leaving the pure linear rule:
 
@@ -352,7 +352,7 @@ $$
 
 That cancellation is the mathematical heartbeat of Special Relativity—and sets up everything Dirac builds in Sections 1 and 2.
 If you're ready to keep moving through your scanned pages, let me know if you want to:
-Unpack Section 2 (Oblique Axes) at the bottom of page 3—specifically how tilting axes introduces $g_{\mu \nu}$Or check the index balancing rules at the top of page 3 first
+Unpack Section 2 (Oblique Axes) at the bottom of page 3—specifically how tilting axes introduces $`g_{\mu \nu}`$Or check the index balancing rules at the top of page 3 first
 
 
 ---

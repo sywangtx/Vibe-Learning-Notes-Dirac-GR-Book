@@ -39,7 +39,7 @@ Are A and B in 1.2 and 1.3 both matrices
 
 ---
 
-No—$A^{\mu}$ and $B^{\mu}$ are 4-component vectors (1D arrays of four numbers), not 2D matrices.
+No— $A^{\mu}$ and $B^{\mu}$ are 4-component vectors (1D arrays of four numbers), not 2D matrices.
 
 What $A^{\mu}$ and $B^{\mu}$ Actually Are
 
@@ -117,7 +117,7 @@ $$
 2. Equation (1.5): Moving from 4-Component Vectors to 16-Component Tensors (Matrices)
 
 In (1.3), we multiplied $A^{\mu}$ and $B^{\mu}$ with the same index $\mu$ and summed them to get 1 number (the inner product).
-On page 2, Dirac instead keeps the indices different—$\mu$ for $A$ and $\nu$ for $B$—and forms all 16 possible products $A^{\mu}B^{\nu}$ without summing:
+On page 2, Dirac instead keeps the indices different— $\mu$ for $A$ and $\nu$ for $B$ —and forms all 16 possible products $A^{\mu}B^{\nu}$ without summing:
 
 $$
 A^{\mu}B^{\nu}=\left(\begin{matrix}A^{0}B^{0}&A^{0}B^{1}&A^{0}B^{2}&A^{0}B^{3}\\ A^{1}B^{0}&A^{1}B^{1}&A^{1}B^{2}&A^{1}B^{3}\\ A^{2}B^{0}&A^{2}B^{1}&A^{2}B^{2}&A^{2}B^{3}\\ A^{3}B^{0}&A^{3}B^{1}&A^{3}B^{2}&A^{3}B^{3}\end{matrix}\right)
@@ -289,7 +289,7 @@ Dirac includes one crucial phrase in the paragraph just above equation (1.1):
 "The laws of special relativity allow us to make linear nonhomogeneous transformations of the coordinates, resulting in linear homogeneous transformations of the $dx^{\mu}$."
 That single word—linear—is the dividing line between Special and General Relativity:
 • Special Relativity (Section 1): You are restricted to straight-line inertial frames (Lorentz transformations + constant shifts). Because the transformations are linear, the coefficients in front of $(dx^0)^2, (dx^1)^2, (dx^2)^2, (dx^3)^2$ stay fixed as $(+1, -1, -1, -1)$ everywhere in spacetime, and tensors transform globally with constant matrices.
-• General Relativity (Section 3 onward): You allow arbitrary nonlinear, curved coordinate transformations (accelerating frames and gravitational fields). Once transformations become nonlinear, those fixed $(+1, -1, -1, -1)$ signs turn into position-dependent functions $`g_{\mu\nu}(x)`$—and you need Dirac's tensor machinery from Section 1 to keep the laws of physics intact.
+• General Relativity (Section 3 onward): You allow arbitrary nonlinear, curved coordinate transformations (accelerating frames and gravitational fields). Once transformations become nonlinear, those fixed $(+1, -1, -1, -1)$ signs turn into position-dependent functions $`g_{\mu\nu}(x)`$ —and you need Dirac's tensor machinery from Section 1 to keep the laws of physics intact.
 
 3. Why Dirac Starts Here
 

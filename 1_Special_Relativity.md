@@ -35,11 +35,11 @@ If you're ready to keep moving through Section 1 and Section 2 (Oblique Axes), l
 
 ---
 
-Are A and B in 1.2 and 1.3 both matrices
+A and B in 1.2 and 1.3 are both vectors not matrices.Correct?
 
 ---
 
-No— $A^{\mu}$ and $B^{\mu}$ are 4-component vectors (1D arrays of four numbers), not 2D matrices.
+Correct — $A^{\mu}$ and $B^{\mu}$ are 4-component vectors (1D arrays of four numbers), not 2D matrices.
 
 What $A^{\mu}$ and $B^{\mu}$ Actually Are
 

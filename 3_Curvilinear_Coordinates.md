@@ -20,7 +20,7 @@ If $Q$ is already a tensor component with indices, say $A^{\nu}$, then $`Q_{,\mu
 
 The Crucial Caveat Dirac Sets Up Next
 
-Notice why Dirac is careful to say "or one of its components" rather than calling $`Q_{,\mu}`$ a tensor right away: while $`Q_{,\mu}`$ is always a valid partial derivative of a function of four variables, when $Q$ is a component of a vector or tensor ($`A_{,\mu}^{\nu}`$), the ordinary partial derivative $`A_{,\mu}^{\nu}`$ does not transform like a tensor in curvilinear coordinates—which is the exact problem that forces Dirac to invent the covariant derivative ($`A_{\;\,;\mu}^{\nu}`$) and Christoffel symbols in the very next section!
+Notice why Dirac is careful to say "or one of its components" rather than calling $`Q_{,\mu}`$ a tensor right away: while $`Q_{,\mu}`$ is always a valid partial derivative of a function of four variables, when $Q$ is a component of a vector or tensor ($`A_{,\mu}^{\nu}`$), the ordinary partial derivative $`A_{,\mu}^{\nu}`$ does not transform like a tensor in curvilinear coordinates—which is the exact problem that forces Dirac to invent the covariant derivative ($`A_{\,;\mu}^{\nu}`$) and Christoffel symbols in the very next section!
 Would you like to upload the scan of pages 6–7 to see how Dirac tests the transformation law of $`Q_{,\mu}`$ and $`A_{,\mu}^{\nu}`$, or unpack any remaining detail from page 5 first?
 
 ---
@@ -82,7 +82,7 @@ $$
 • Master tensor definition (3.6): Any multi-index object is a tensor if every upstairs index transforms with $`x_{,\text{old}}^{\text{new}}`$ (like (3.2)) and every downstairs index transforms with $`x_{,\text{new}}^{\text{old}}`$ (like (3.5)):
 
 $$
-T_{\;\;\;\;\;\;\gamma ^{\prime}}^{\alpha ^{\prime}\beta ^{\prime}}=x_{,\lambda}^{\alpha ^{\prime}}\,x_{,\mu}^{\beta ^{\prime}}\,x_{,\gamma ^{\prime}}^{\nu}\,T_{\;\;\;\;\nu}^{\lambda \mu}\qquad (3.6)
+T_{\;\;\;\;\;\gamma ^{\prime}}^{\alpha ^{\prime}\beta ^{\prime}}=x_{,\lambda}^{\alpha ^{\prime}}\,x_{,\mu}^{\beta ^{\prime}}\,x_{,\gamma ^{\prime}}^{\nu}\,T_{\;\;\;\nu}^{\lambda \mu}\qquad (3.6)
 $$
 
 4. Two Crucial Payoffs at the Bottom of Page 7: Equation (3.7)

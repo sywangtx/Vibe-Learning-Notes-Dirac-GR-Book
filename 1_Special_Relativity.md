@@ -1,4 +1,4 @@
-I am good with the first two three paragraphs for 1. special relativity, the trouble starts right away on (1.1), what I was thinking is the following: velocity or speed of light, is dx/dt = v or c => to make c = 1, dx = dt so dt - dx = 0 (???), square that does not get me (1.1) or does it
+My trouble starts right away on (1.1), there must be some deep physical meaning of how (1.1) is written. what I was thinking is the following: velocity vector is dx/dt = v, with both x and v being 3-d vectors. If we make v = c the speed of light, then dx = dt if c=1, so square on both sides and move the spacial coordinates to the left hand side, do we not get (1.1)? 
 
 ---
 

@@ -52,7 +52,7 @@ $$
 • In matrix language, they are single columns (or rows), not square matrices. If you wanted to write $A^{\mu}$ in matrix form, it would just be a $4 \times 1$ column vector:
 
 $$
-A=\left(\begin{matrix}A^{0}\\ A^{1}\\ A^{2}\\ A^{3}\end{matrix}\right)
+A=\left(\begin{matrix}A^{0}\\\\ A^{1}\\\\ A^{2}\\\\ A^{3}\end{matrix}\right)
 $$
 
 (For example, the 4-momentum of a particle is $`p^\mu = (E, p_x, p_y, p_z)`$, and the 4-displacement is $dx^\mu = (dt, dx, dy, dz)$.)
@@ -120,7 +120,7 @@ In (1.3), we multiplied $A^{\mu}$ and $B^{\mu}$ with the same index $\mu$ and su
 On page 2, Dirac instead keeps the indices different— $\mu$ for $A$ and $\nu$ for $B$ —and forms all 16 possible products $A^{\mu}B^{\nu}$ without summing:
 
 $$
-A^{\mu}B^{\nu}=\left(\begin{matrix}A^{0}B^{0}&A^{0}B^{1}&A^{0}B^{2}&A^{0}B^{3}\\ A^{1}B^{0}&A^{1}B^{1}&A^{1}B^{2}&A^{1}B^{3}\\ A^{2}B^{0}&A^{2}B^{1}&A^{2}B^{2}&A^{2}B^{3}\\ A^{3}B^{0}&A^{3}B^{1}&A^{3}B^{2}&A^{3}B^{3}\end{matrix}\right)
+A^{\mu}B^{\nu}=\left(\begin{matrix}A^{0}B^{0}&A^{0}B^{1}&A^{0}B^{2}&A^{0}B^{3}\\\\ A^{1}B^{0}&A^{1}B^{1}&A^{1}B^{2}&A^{1}B^{3}\\\\ A^{2}B^{0}&A^{2}B^{1}&A^{2}B^{2}&A^{2}B^{3}\\\\ A^{3}B^{0}&A^{3}B^{1}&A^{3}B^{2}&A^{3}B^{3}\end{matrix}\right)
 $$
 
 This $4 \times 4$ grid of 16 numbers is a rank-2 tensor (the outer product).
@@ -218,7 +218,7 @@ Why He Needs Multiple Different Vectors
 Think of any $4 \times 4$ matrix—say, the identity matrix:
 
 $$
-T^{\mu \nu}=\left(\begin{matrix}1&0&0&0\\ 0&1&0&0\\ 0&0&1&0\\ 0&0&0&1\end{matrix}\right)
+T^{\mu \nu}=\left(\begin{matrix}1&0&0&0\\\\ 0&1&0&0\\\\ 0&0&1&0\\\\ 0&0&0&1\end{matrix}\right)
 $$
 
 Can you write this $4 \times 4$ matrix as a single product $A^{\mu}B^{\nu}$?

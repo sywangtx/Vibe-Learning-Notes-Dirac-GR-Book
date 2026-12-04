@@ -97,14 +97,14 @@ the master waited until equation (3.6) to finally define a tensor; and casually 
 
 ---
 
-Yes, Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) could have defined tensors earlier—in fact, he already wrote down the linear transformation rules in Section 1 and Section 2—but he deliberately waited until curvilinear coordinates (Section 3) so that the definition would survive the leap from flat spacetime to curved spacetime without needing to be rewritten.
-This is one of the best examples of Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist)'s surgical economy as an author. Here is why he held off until equation (3.6):
+Yes, Dirac could have defined tensors earlier—in fact, he already wrote down the linear transformation rules in Section 1 and Section 2—but he deliberately waited until curvilinear coordinates (Section 3) so that the definition would survive the leap from flat spacetime to curved spacetime without needing to be rewritten.
+This is one of the best examples of Dirac's surgical economy as an author. Here is why he held off until equation (3.6):
 
 1. In Sections 1 & 2, Only Linear Transformations Existed
 
 • Section 1 (Special Relativity): Coordinate changes were restricted to global Lorentz transformations ($``x'^\mu = a^\mu_\nu x^\nu``$) with constant coefficients $`a_{\nu}^{\mu}`$.
 • Section 2 (Oblique Axes): Coordinate changes were restricted to global linear (affine) transformations ($``y^\alpha = c^\alpha_\mu x^\mu``$) with constant coefficients $`c_{\mu}^{\alpha}`$.
-• If Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) had defined a tensor back in Section 1 or 2 using constant transformation matrices $`c_{\mu}^{\alpha}`$, that definition would have broken immediately on page 6 the moment he introduced arbitrary curvilinear coordinates $x^{\mu'}(x^0, x^1, x^2, x^3)$.
+• If Dirac had defined a tensor back in Section 1 or 2 using constant transformation matrices $`c_{\mu}^{\alpha}`$, that definition would have broken immediately on page 6 the moment he introduced arbitrary curvilinear coordinates $x^{\mu'}(x^0, x^1, x^2, x^3)$.
 
 2. Why Curvilinear Coordinates Force Partial Derivatives ($``x_{,\nu}^{\mu ^{\prime}}``$)
 
@@ -114,15 +114,15 @@ $$
 \delta x^{\mu ^{\prime}}=x_{,\nu}^{\mu ^{\prime}}\,\delta x^{\nu}
 $$
 
-By waiting until Section 3 to introduce the Jacobian partial derivatives $`x^{\mu'}_{,\nu} \equiv \frac{\partial x^{\mu'}}{\partial x^\nu}`$ and their inverses $`x^\lambda_{,\mu'} \equiv \frac{\partial x^\lambda}{\partial x^{\mu'}}`$, Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) gives one single, permanent definition in (3.6) that covers flat Lorentz frames, oblique axes, accelerating frames, and full curved Riemannian spacetime all at once. (Notice that when the transformation happens to be linear, $`x_{,\nu}^{\mu ^{\prime}}`$ automatically reduces to the constant matrix $`c_{\nu}^{\mu ^{\prime}}`$ of Section 2!)
+By waiting until Section 3 to introduce the Jacobian partial derivatives $`x^{\mu'}_{,\nu} \equiv \frac{\partial x^{\mu'}}{\partial x^\nu}`$ and their inverses $`x^\lambda_{,\mu'} \equiv \frac{\partial x^\lambda}{\partial x^{\mu'}}`$, Dirac gives one single, permanent definition in (3.6) that covers flat Lorentz frames, oblique axes, accelerating frames, and full curved Riemannian spacetime all at once. (Notice that when the transformation happens to be linear, $`x_{,\nu}^{\mu ^{\prime}}`$ automatically reduces to the constant matrix $`c_{\nu}^{\mu ^{\prime}}`$ of Section 2!)
 
 3. Why He Casually Proved $`S_{,\mu}`$ is a Covariant Vector Right After (3.7)
 
 That casual four-line proof at the bottom of page 7 is actually a deliberate narrative trap—or setup—for Section 4:
 1. First, he shows how effortless differentiation is for a scalar field $S$: the ordinary partial derivative $`S_{,\mu}`$ transforms cleanly via the chain rule $`S_{,\lambda'} = S_{,\mu} x^\mu_{,\lambda'}`$, so $`S_{,\mu}`$ is already a bona fide covariant vector.
-2. Naturally, the reader thinks: "Great, differentiating a tensor just adds a downstairs index ,\mu!"
-3. Then, on the very next page (Section 4), Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) differentiates a vector field $`A_{\mu}`$ instead of a scalar $S$ —and shows that the second derivative $`x_{,\mu ^{\prime}\nu ^{\prime}}^{\alpha}`$ pops out from the product rule, destroying the tensor transformation law and proving that ordinary partial derivatives of vectors are non-tensors.
-In short: Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) delayed the formal definition until (3.6) so it would be completely general, and then immediately gave us the "easy" case ($``S_{,\mu}``$) at the bottom of page 7 to sharpen the contrast when partial differentiation fails for vectors on page 8.
+2. Naturally, the reader thinks: "Great, differentiating a tensor just adds a downstairs index $,\mu$ !"
+3. Then, on the very next page (Section 4), Dirac differentiates a vector field $`A_{\mu}`$ instead of a scalar $S$ —and shows that the second derivative $`x_{,\mu ^{\prime}\nu ^{\prime}}^{\alpha}`$ pops out from the product rule, destroying the tensor transformation law and proving that ordinary partial derivatives of vectors are non-tensors.
+In short: Dirac delayed the formal definition until (3.6) so it would be completely general, and then immediately gave us the "easy" case ($``S_{,\mu}``$) at the bottom of page 7 to sharpen the contrast when partial differentiation fails for vectors on page 8.
 Would you like to upload pages 8–9 now to watch Dirac spring that exact trap with non-tensors and covariant differentiation, or linger on any detail from Section 3 first?
 
 ---

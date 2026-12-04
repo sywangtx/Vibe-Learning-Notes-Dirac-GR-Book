@@ -8,7 +8,7 @@ Why Dirac Introduces $Q$ So Broadly on Page 5
 
 • A single mathematical object at every spacetime point: In Section 3, Dirac transitions from flat spacetime with global straight axes to curved or general curvilinear coordinates, where the coordinate grid can bend and stretch from point to point. A "field quantity" is simply something that takes a definite value at each point $(x^0, x^1, x^2, x^3)$. [1]
 • Scalar or single tensor component: Dirac specifically notes "such a quantity $Q$ (or one of its components if it has several)". For example:
-	• If $Q$ is a scalar field (like temperature or a scalar potential $\phi(x)$), $Q$ itself is the whole quantity.
+	• If $Q$ is a scalar field (like temperature or a scalar potential $`\phi(x)`$), $Q$ itself is the whole quantity.
 	• If you have a vector field $A^\nu(x)$, then $Q$ stands for just one chosen component—say $A^0(x^0, x^1, x^2, x^3)$ —treated purely as an ordinary real-valued function of four variables so you can take its partial derivative. [1]
 • Introducing the comma notation ($`Q_{,\mu}`$): Because $Q$ is a function of the four coordinates $(x^0, x^1, x^2, x^3)$, we can take its partial derivative with respect to any one coordinate $x^{\mu}$:
 

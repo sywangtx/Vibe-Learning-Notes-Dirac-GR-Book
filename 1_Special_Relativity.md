@@ -1,4 +1,4 @@
-My trouble starts right away on (1.1), there must be some deep physical meaning of how (1.1) is written. what I was thinking is the following: velocity vector is dx/dt = v, with both x and v being 3-d vectors. If we make v = c the speed of light, then dx = dt if c=1, so square on both sides and move the spacial coordinates to the left hand side, do we not get (1.1)? 
+There must be a physical meaning of how equation (1.1) is written. What I thought at the first glance was the following: velocity is $dx/dt = v$, with both $x$ and $v$ being 3-d vectors. If we make $v = c$, the speed of light, then $dx = dt$ when $c=1$, then square on both sides and move the spacial coordinates to the right hand side, do we not get (1.1)? 
 
 ---
 
@@ -7,11 +7,11 @@ You are looking at two slightly different things: a light ray (where the interva
 1. How a Light Ray Leads to Equation (1.1)
 
 Suppose a flash of light travels from an event $(t, x, y, z)$ to a nearby event $(t + dt, x + dx, y + dy, z + dz)$.
-• In ordinary units, the distance traveled by light in time $dt$ is $\sqrt{dx^2 + dy^2 + dz^2} = c\,dt$.
-• Squaring both sides gives $dx^2 + dy^2 + dz^2 = c^2\,dt^2$, or:
+• In ordinary units, the distance traveled by light in time $dt$ is $\sqrt{dx^2 + dy^2 + dz^2} = cdt$.
+• Squaring both sides gives $dx^2 + dy^2 + dz^2 = c^2dt^2$, or:
 
 $$
-c^{2}\,dt^{2}-dx^{2}-dy^{2}-dz^{2}=0
+c^{2}dt^{2}-dx^{2}-dy^{2}-dz^{2}=0
 $$
 
 • Now set units so that $c = 1$ (for instance, measuring time in seconds and distance in light-seconds) and use Dirac's coordinate labels $x^0 = t$, $x^1 = x$, $x^2 = y$, $x^3 = z$. For a light ray, the quantity:

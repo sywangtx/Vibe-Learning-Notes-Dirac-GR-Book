@@ -11,14 +11,14 @@ $$
 Now suppose you switch to oblique rectilinear axes—straight lines that meet at arbitrary angles instead of $90^{\circ}$. Because the axes are still straight lines, each old coordinate displacement $`dx_{\text{old}}^{\alpha}`$ is simply a linear combination of the new oblique displacements $`dx_{\text{new}}^{\mu}`$:
 
 $$
-dx_{\text{old}}^{\alpha}=C_{\ \mu}^{\alpha}\,dx_{\text{new}}^{\mu}
+dx_{\text{old}}^{\alpha}=C_{\ \mu}^{\alpha}dx_{\text{new}}^{\mu}
 $$
 
 where $`C_{\ \mu}^{\alpha}`$ is just a matrix of constant numbers describing how much the axes are tilted.
 When you plug those linear combinations into (1.1) and square them, you no longer just get $(dx^0)^2, (dx^1)^2, \dots$ —you get all possible cross-products like $dx^{0}dx^{1}$, $dx^{1}dx^{2}$, and so on. Dirac collects all the resulting constant coefficients in front of every pair $dx^{\mu}dx^{\nu}$ and calls them $`g_{\mu \nu}`$:
 
 $$
-ds^{2}=g_{\mu \nu}\,dx^{\mu}dx^{\nu}\qquad (2.1)
+ds^{2}=g_{\mu \nu}dx^{\mu}dx^{\nu}\qquad (2.1)
 $$
 
 (Remember: with double Einstein summation over $\mu = 0,1,2,3$ and $\nu = 0,1,2,3$, this single compact expression stands for a sum of 16 terms.)
@@ -28,7 +28,7 @@ $$
 Notice that in the double sum $`g_{\mu\nu}\,dx^\mu dx^\nu`$, the product $dx^{1}dx^{2}$ appears twice:
 
 $$
-g_{12}\,dx^{1}dx^{2}+g_{21}\,dx^{2}dx^{1}=(g_{12}+g_{21})\,dx^{1}dx^{2}
+g_{12}dx^{1}dx^{2}+g_{21}dx^{2}dx^{1}=(g_{12}+g_{21})dx^{1}dx^{2}
 $$
 
 Because ordinary numbers commute ($dx^1 dx^2 = dx^2 dx^1$), only the sum $`g_{12} + g_{21}`$ ever enters the distance formula—any antisymmetric difference $`(g_{12} - g_{21})`$ cancels out completely. So by convention, we split the coefficient evenly and set $`g_{\mu\nu} = g_{\nu\mu}`$.
@@ -48,7 +48,7 @@ $$
 3. Simplify the middle term using symmetry: In the second term inside the parentheses, $`g_{\mu\nu}B^\mu A^\nu`$, relabel the dummy indices $\mu \leftrightarrow \nu$ (so it becomes $`g_{\nu\mu}B^\nu A^\mu`$) and use $`g_{\nu\mu} = g_{\mu\nu}`$. Both terms inside the parentheses become identical:
 
 $$
-g_{\mu \nu}A^{\mu}B^{\nu}+g_{\mu \nu}A^{\mu}B^{\nu}=2\,g_{\mu \nu}A^{\mu}B^{\nu}
+g_{\mu \nu}A^{\mu}B^{\nu}+g_{\mu \nu}A^{\mu}B^{\nu}=2g_{\mu \nu}A^{\mu}B^{\nu}
 $$
 
 4. Match powers of $\lambda$: Because this whole polynomial in $\lambda$ gives the exact same invariant value for every choice of $\lambda$ (whether $\lambda = 0, 1, 2, \dots$), each coefficient must separately be an invariant—proving immediately that $`g_{\mu\nu}A^\mu B^\nu`$ is invariant!

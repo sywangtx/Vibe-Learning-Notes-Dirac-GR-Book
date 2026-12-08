@@ -4,9 +4,9 @@ Step-by-step study notes working through Paul A. M. Dirac's classic 1975 monogra
 
 ## Motivation
 
-I first learned General Relativity in graduate school nearly four decades ago, back when the subject was taught the old-fashioned, **index-driven** way—tracking covariant and contravariant indices, metric components, Christoffel symbols, and transformation laws explicitly by hand.
+I first learned General Relativity in graduate school nearly four decades ago, via mimeographed lecture notes written by one of the teachers, back when the subject was taught the old-fashioned, **index-driven** way—tracking covariant and contravariant indices, metric components, Christoffel symbols, and transformation laws explicitly by hand.  Since only two students enrolled in the course, the teacher decided not to give any classroom lectures.  I ended up learning the whole course on my own, working through the lecture notes one equation at a time. 
 
-Modern textbooks largely favor abstract, **index-free** differential geometry. While elegant, I wanted the nostalgia and visceral satisfaction of relearning the theory the exact same way I learned it the first time: through classical tensor calculus and explicit component manipulations. Having access to Google's free AI as a tireless, always-available study partner makes it possible to revisit Dirac's terse derivations and unpack every algebraic step line by line.
+Modern textbooks largely favor abstract, **index-free** differential geometry. While elegant, I wanted the nostalgia and visceral thrill of relearning the theory the exact same way I learned it the first time: through classical tensor calculus and explicit component manipulations. Having access to Google's free AI as a tireless, always-available study partner makes it possible to revisit Dirac's terse derivations and unpack every algebraic step line by line. 
 
 ## Why Dirac?
 

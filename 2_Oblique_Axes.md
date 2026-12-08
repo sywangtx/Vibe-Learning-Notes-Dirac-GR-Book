@@ -52,7 +52,8 @@ g_{\mu \nu}A^{\mu}B^{\nu}+g_{\mu \nu}A^{\mu}B^{\nu}=2g_{\mu \nu}A^{\mu}B^{\nu}
 $$
 
 4. Match powers of $\lambda$: Because this whole polynomial in $\lambda$ gives the exact same invariant value for every choice of $\lambda$ (whether $\lambda = 0, 1, 2, \dots$), each coefficient must separately be an invariant—proving immediately that $`g_{\mu\nu}A^\mu B^\nu`$ is invariant!
-Whenever you scan and upload the next pages (the rest of Section 2 and Section 3: Curvilinear Coordinates), we can unpack:
+
+The rest of Section 2 and Section 3: Curvilinear Coordinates, we can unpack:
 • How $`g_{\mu \nu}`$ is used to lower indices in general axes ($`A_\mu = g_{\mu\nu}A^\nu`$) and how its inverse $g^{\mu \nu}$ raises them back up
 • How Dirac transitions from straight oblique axes to curved coordinates in Section 3
 
@@ -80,13 +81,13 @@ $$
 Switching to oblique coordinates $x^{\mu}$ means expressing the old coordinates $y^{\alpha}$ as linear combinations of the new ones:
 
 $$
-y^{\alpha}=c_{\;\mu}^{\alpha}x^{\mu}
+y^{\alpha}=c_{\mu}^{\alpha}x^{\mu}
 $$
 
 where $`c^\alpha_{\;\mu} = \frac{\partial y^\alpha}{\partial x^\mu}`$ is a real $4 \times 4$ matrix of constants. For the four oblique axes to be linearly independent (spanning all 4 dimensions without collapsing onto a lower-dimensional hyperplane), this transformation matrix must be invertible, meaning its determinant is non-zero:
 
 $$
-J=\det (c_{\;\mu}^{\alpha})\ne 0
+J=\det (c_{\mu}^{\alpha})\ne 0
 $$
 
 3. Compute the Determinant $g$ in Oblique Coordinates
@@ -94,7 +95,7 @@ $$
 Substituting $`dy^\alpha = c^\alpha_{\;\mu} dx^\mu`$ into the invariant interval $`ds^2 = \eta_{\alpha\beta} dy^\alpha dy^\beta`$ gives the new metric tensor components $`g_{\mu \nu}`$:
 
 $$
-g_{\mu \nu}=\eta _{\alpha \beta}c_{\;\mu}^{\alpha}c_{\;\nu}^{\beta}
+g_{\mu \nu}=\eta _{\alpha \beta}c_{\mu}^{\alpha}c_{\nu}^{\beta}
 $$
 
 In matrix notation, this is $G = C^T \eta C$. Taking the determinant of both sides uses the product rule $\det(AB) = \det(A)\det(B)$ and $\det(C^T) = \det(C)$:
@@ -114,23 +115,23 @@ $$
 • Because $`c_{\;\mu}^{\alpha}`$ are real numbers and the axes are linearly independent, $J$ is a real, non-zero number, so $J^2 > 0$.
 • Multiplying by $-1$ forces $g = -J^2 < 0$ for any choice of real oblique axes in 4D spacetime.
 • Geometric intuition: No matter how much you tilt or stretch the coordinate axes (as long as they remain independent real axes), you can never turn a timelike direction into three spacelike ones or vice versa—spacetime always retains one positive eigenvalue and three negative eigenvalues, keeping $g$ strictly negative (which also guarantees that $\sqrt{-g}$ is always a real number later on when Dirac defines invariant volume elements!).
-Would you like to continue unpacking the rest of Section 2 (such as how Dirac defines the reciprocal/contravariant metric $g^{\mu \nu}$ from $g \neq 0$), or move on to Section 3 (Curvilinear Coordinates)?
+Let's continue unpacking the rest of Section 2 (such as how Dirac defines the reciprocal/contravariant metric $g^{\mu \nu}$ from $g \neq 0$)
 
 ---
 
-Expanding the dummy index $\nu = 0, 1, 2, 3$ in equation (2.4) ($`g_{\mu\nu} g^{\nu\rho} = g_\mu^\rho`$) when $\mu = \rho$ reproduces the cofactor expansion of the determinant $g$ along row $\mu$ divided by $g$ itself, which equals $1$ and gives the first line of equation (2.5). [1]
-(Note Dirac's signature notation on page 4: instead of writing $`\delta _{\mu}^{\rho}`$ for the Kronecker delta, Dirac writes $`g_{\mu}^{\rho}`$.) [1]
+Expanding the dummy index $\nu = 0, 1, 2, 3$ in equation (2.4) ($`g_{\mu\nu} g^{\nu\rho} = g_\mu^\rho`$) when $\mu = \rho$ reproduces the cofactor expansion of the determinant $g$ along row $\mu$ divided by $g$ itself, which equals $1$ and gives the first line of equation (2.5). 
+(Note Dirac's signature notation on page 4: instead of writing $`\delta _{\mu}^{\rho}`$ for the Kronecker delta, Dirac writes $`g_{\mu}^{\rho}`$.) 
 
 1. Dirac's Setup on Page 4
 
-Right above (2.4), Dirac defines each contravariant component $g^{\mu \nu}$ as: [1]
+Right above (2.4), Dirac defines each contravariant component $g^{\mu \nu}$ as: 
 
 $$
 g^{\mu \nu}=\frac{\text{cofactor}(g_{\mu \nu})}{g}
 $$
 
-where $`g = \det(g_{\alpha\beta}) \neq 0`$, and notes that $g^{\mu\nu} = g^{\nu\mu}$ because $`g_{\mu \nu}`$ is symmetric. [1]
-Equation (2.4) states: [1]
+where $`g = \det(g_{\alpha\beta}) \neq 0`$, and notes that $g^{\mu\nu} = g^{\nu\mu}$ because $`g_{\mu \nu}`$ is symmetric. 
+Equation (2.4) states: 
 
 $$
 g_{\mu \nu}g^{\nu \rho}=g_{\mu}^{\rho}\qquad (2.4)
@@ -144,7 +145,7 @@ $$
 g_{\mu}^{\mu}=g_{\mu 0}g^{0\mu}+g_{\mu 1}g^{1\mu}+g_{\mu 2}g^{2\mu}+g_{\mu 3}g^{3\mu}
 $$
 
-Using the symmetry $g^{\nu\mu} = g^{\mu\nu}$ and substituting Dirac's cofactor definition $`g^{\mu\nu} = \frac{\text{cofactor}(g_{\mu\nu})}{g}`$: [1]
+Using the symmetry $g^{\nu\mu} = g^{\mu\nu}$ and substituting Dirac's cofactor definition $`g^{\mu\nu} = \frac{\text{cofactor}(g_{\mu\nu})}{g}`$: 
 
 $$
 g_{\mu}^{\mu}=\frac{1}{g}\Big[g_{\mu 0}\,\text{cofactor}(g_{\mu 0})+g_{\mu 1}\,\text{cofactor}(g_{\mu 1})+g_{\mu 2}\,\text{cofactor}(g_{\mu 2})+g_{\mu 3}\,\text{cofactor}(g_{\mu 3})\Big]
@@ -170,7 +171,7 @@ $$
 g_{\mu}^{\rho}=\frac{1}{g}\Big[g_{\mu 0}\,\text{cofactor}(g_{\rho 0})+g_{\mu 1}\,\text{cofactor}(g_{\rho 1})+g_{\mu 2}\,\text{cofactor}(g_{\rho 2})+g_{\mu 3}\,\text{cofactor}(g_{\rho 3})\Big]
 $$
 
-That bracketed sum is the determinant of a matrix where row $\rho$ has been replaced by a duplicate copy of row $\mu$. Because any determinant with two identical rows vanishes, the numerator is $0$, giving: [1]
+That bracketed sum is the determinant of a matrix where row $\rho$ has been replaced by a duplicate copy of row $\mu$. Because any determinant with two identical rows vanishes, the numerator is $0$, giving: 
 
 $$
 \begin{aligned}g_{\mu}^{\rho}&=1\quad \text{for\}\mu =\rho ,\\ &=0\quad \text{for\}\mu \ne \rho .\end{aligned}\qquad (2.5)
@@ -178,7 +179,7 @@ $$
 
 Bonus Check: Dirac's Physical Argument for $g < 0$ on Page 4
 
-Notice how cleanly Dirac proves $g < 0$ in the second paragraph of page 4 without even writing out a Jacobian matrix: in orthogonal axes, $g = (1)(-1)(-1)(-1) = -1$. Because you can tilt orthogonal axes into oblique axes continuously without the axes ever becoming linearly dependent ($g = 0$), $g$ varies continuously and can never cross zero—so it must remain strictly negative ($g < 0$). [1]
+Notice how cleanly Dirac proves $g < 0$ in the second paragraph of page 4 without even writing out a Jacobian matrix: in orthogonal axes, $g = (1)(-1)(-1)(-1) = -1$. Because you can tilt orthogonal axes into oblique axes continuously without the axes ever becoming linearly dependent ($g = 0$), $g$ varies continuously and can never cross zero—so it must remain strictly negative ($g < 0$). 
 
 
 

@@ -1,4 +1,4 @@
-Section 5 is even shorter than Section 4. Here the master finally mentions the Great Man's name. But the section itself only introduces the concept of locally flat Riemann space and the great man assumed that physical universe is of this nature. $ds^2$ is a rehash of section 3. The last sentence points out $g_{\mu\nu} determine both the coordinate system and the curvature of the space. 
+Section 5 is even shorter than Section 4. Here the master finally mentions the Great Man's name. But the section itself only introduces the concept of locally flat Riemann space and the great man assumed that physical universe is of this nature. $ds^2$ is a rehash of section 3. The last sentence points out $g_{\mu\nu}$ determine both the coordinate system and the curvature of the space. 
 
 ---
 

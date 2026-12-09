@@ -33,11 +33,4 @@ Here $`x^{\lambda'}{}_{,\alpha} \equiv \frac{\partial x^{\lambda'}}{\partial x^\
 • Upper primed index + lower unprimed index ($``x^{\lambda'}{}_{,\alpha}``$) maps unprimed contravariant components to primed ones: $`A^{\lambda'} = A^\alpha x^{\lambda'}{}_{,\alpha}`$.
 • Because $`P_{\alpha \beta \gamma}`$ has lower indices, its transformation uses the same partial derivative $`x^{\mu'}{}_{,\beta} = \frac{\partial x^{\mu'}}{\partial x^\beta}`$, not the inverse $\frac{\partial x^{\beta}}{\partial x^{\mu ^{\prime}}}$. That matches covariant transformation without needing extra minus signs or inverses. 
 
-5. Quick sanity check on Section 5 at the bottom
-
-Not Section 4, but worth flagging before tomorrow's next page: Dirac writes $`ds^2 = g_{\mu\nu} dx^\mu dx^\nu`$ with $ds$ real for timelike and imaginary for spacelike. That locks in his mostly-minus signature $(+,-,-,-)$ —keep that in mind whenever you compare signs with mostly-plus books. 
-If you want to keep moving within your 30 minutes, we can:
-Check the Quotient Theorem on a concrete nontensor trap (like $`\partial _{\mu}A_{\nu}`$)Unpack Section 5's last sentence on how $`g_{\mu\nu}(x)`$ encodes both coordinates and curvatureJump straight to your scan of Section 6–7 (where $`\Gamma _{\nu \rho}^{\mu}`$ shows up as your first real nontensor)
-
----
 

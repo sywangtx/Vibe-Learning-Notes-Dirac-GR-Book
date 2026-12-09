@@ -9,8 +9,8 @@ That one sentence packs the central headache of GR: $`g_{\mu\nu}(x)`$ mixes coor
 1. Same space, wildly different $`g_{\mu\nu}(x)`$
 
 Take ordinary flat 2D Euclidean space:
-• Cartesian $(x, y)$: $`g_{\mu\nu} = \operatorname{diag}(1, 1)`$
-• Polar $(r, \theta)$: $`g_{\mu\nu} = \operatorname{diag}(1, r^2)`$
+• Cartesian $(x, y)$: $`g_{\mu\nu} = \mathrm{diag}(1, 1)`$
+• Polar $(r, \theta)$: $`g_{\mu\nu} = \mathrm{diag}(1, r^2)`$
 The functions $`g_{\mu\nu}(x)`$ now depend on position, $`\partial_\rho g_{\mu\nu} \neq 0`$, and the Christoffel symbols won't all vanish—yet the curvature is identically zero. Changing $x^\mu \to x^{\mu'}(x)$ transforms $`g_{\mu \nu}`$ by
 
 $$

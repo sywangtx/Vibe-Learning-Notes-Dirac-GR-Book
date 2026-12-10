@@ -21,7 +21,6 @@ If $Q$ is already a tensor component with indices, say $A^{\nu}$, then $`Q_{,\mu
 The Crucial Caveat Dirac Sets Up Next
 
 Notice why Dirac is careful to say "or one of its components" rather than calling $`Q_{,\mu}`$ a tensor right away: while $`Q_{,\mu}`$ is always a valid partial derivative of a function of four variables, when $Q$ is a component of a vector or tensor ($`A_{,\mu}^{\nu}`$), the ordinary partial derivative $`A_{,\mu}^{\nu}`$ does not transform like a tensor in curvilinear coordinates—which is the exact problem that forces Dirac to invent the covariant derivative ($`A_{\,;\mu}^{\nu}`$) and Christoffel symbols in the very next section!
-Would you like to upload the scan of pages 6–7 to see how Dirac tests the transformation law of $`Q_{,\mu}`$ and $`A_{,\mu}^{\nu}`$, or unpack any remaining detail from page 5 first?
 
 ---
 
@@ -52,13 +51,13 @@ Because Dirac compresses almost all of tensor transformation theory into these t
 • Prototype contravariant vector (3.2): Applying (3.1) to the new coordinates $x^{\mu'}(x^0, x^1, x^2, x^3)$ gives $`\delta x^{\mu'} = x^{\mu'}_{,\nu}\,\delta x^\nu`$. Any 4-component object $A^{\nu}$ that transforms the same way as a coordinate displacement $\delta x^\nu$ is defined as a contravariant vector:
 
 $$
-A^{\mu ^{\prime}}=x_{,\nu}^{\mu ^{\prime}}\,A^{\nu}\qquad (3.2)
+A^{\mu ^{\prime}}=x_{,\nu}^{\mu ^{\prime}}A^{\nu}\qquad (3.2)
 $$
 
 • Reverse transformation (3.3): Swapping primed and unprimed labels gives the inverse rule:
 
 $$
-A^{\lambda}=x_{,\mu ^{\prime}}^{\lambda}\,A^{\mu ^{\prime}}\qquad (3.3)
+A^{\lambda}=x_{,\mu ^{\prime}}^{\lambda}A^{\mu ^{\prime}}\qquad (3.3)
 $$
 
 2. Consistency Check via the Chain Rule: Equation (3.4)
@@ -66,7 +65,7 @@ $$
 If you differentiate the old coordinates with respect to the new ones, and then back to the old ones, the multivariable chain rule gives:
 
 $$
-\frac{\partial x^{\lambda}}{\partial x^{\alpha ^{\prime}}}\frac{\partial x^{\alpha ^{\prime}}}{\partial x^{\nu}}=\frac{\partial x^{\lambda}}{\partial x^{\nu}}=g_{\nu}^{\lambda}\quad \implies \quad x_{,\alpha ^{\prime}}^{\lambda}\,x_{,\nu}^{\alpha ^{\prime}}=g_{\nu}^{\lambda}\qquad (3.4)
+\frac{\partial x^{\lambda}}{\partial x^{\alpha ^{\prime}}}\frac{\partial x^{\alpha ^{\prime}}}{\partial x^{\nu}}=\frac{\partial x^{\lambda}}{\partial x^{\nu}}=g_{\nu}^{\lambda}\quad \implies \quad x_{,\alpha ^{\prime}}^{\lambda}x_{,\nu}^{\alpha ^{\prime}}=g_{\nu}^{\lambda}\qquad (3.4)
 $$
 
 Plugging (3.2) into (3.3) uses (3.4) to recover $`g^\lambda_\nu A^\nu = A^\lambda`$, proving the forward and backward transformations are exact inverses.
@@ -76,13 +75,13 @@ Plugging (3.2) into (3.3) uses (3.4) to recover $`g^\lambda_\nu A^\nu = A^\lambd
 • Covariant vector rule (3.5): Requiring the scalar product $`A^{\mu'} B_{\mu'} = A^\lambda B_\lambda`$ to be invariant forces downstairs indices to transform with the inverse Jacobian matrix:
 
 $$
-B_{\mu ^{\prime}}=x_{,\mu ^{\prime}}^{\lambda}\,B_{\lambda}\qquad (3.5)
+B_{\mu ^{\prime}}=x_{,\mu ^{\prime}}^{\lambda}B_{\lambda}\qquad (3.5)
 $$
 
 • Master tensor definition (3.6): Any multi-index object is a tensor if every upstairs index transforms with $`x_{,\text{old}}^{\text{new}}`$ (like (3.2)) and every downstairs index transforms with $`x_{,\text{new}}^{\text{old}}`$ (like (3.5)):
 
 $$
-T_{\gamma ^{\prime}}^{\alpha ^{\prime}\beta ^{\prime}}=x_{,\lambda}^{\alpha ^{\prime}}\,x_{,\mu}^{\beta ^{\prime}}\,x_{,\gamma ^{\prime}}^{\nu}\,T_{\nu}^{\lambda \mu}\qquad (3.6)
+T_{\gamma ^{\prime}}^{\alpha ^{\prime}\beta ^{\prime}}=x_{,\lambda}^{\alpha ^{\prime}}x_{,\mu}^{\beta ^{\prime}}x_{,\gamma ^{\prime}}^{\nu}T_{\nu}^{\lambda \mu}\qquad (3.6)
 $$
 
 4. Two Crucial Payoffs at the Bottom of Page 7: Equation (3.7)
@@ -111,7 +110,7 @@ This is one of the best examples of Dirac's surgical economy as an author. Here 
 In general curvilinear coordinates, the transformation between $x^{\mu}$ and $x^{\mu ^{\prime}}$ is nonlinear, so there is no global matrix relating coordinates themselves—only a local linear relationship between infinitesimal displacements $\delta x^\mu$ and $\delta x^{\mu'}$ at each point:
 
 $$
-\delta x^{\mu ^{\prime}}=x_{,\nu}^{\mu ^{\prime}}\,\delta x^{\nu}
+\delta x^{\mu ^{\prime}}=x_{,\nu}^{\mu ^{\prime}}\delta x^{\nu}
 $$
 
 By waiting until Section 3 to introduce the Jacobian partial derivatives $`x^{\mu'}_{,\nu} \equiv \frac{\partial x^{\mu'}}{\partial x^\nu}`$ and their inverses $`x^\lambda_{,\mu'} \equiv \frac{\partial x^\lambda}{\partial x^{\mu'}}`$, Dirac gives one single, permanent definition in (3.6) that covers flat Lorentz frames, oblique axes, accelerating frames, and full curved Riemannian spacetime all at once. (Notice that when the transformation happens to be linear, $`x_{,\nu}^{\mu ^{\prime}}`$ automatically reduces to the constant matrix $`c_{\nu}^{\mu ^{\prime}}`$ of Section 2!)

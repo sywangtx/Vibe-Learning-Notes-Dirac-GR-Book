@@ -1,4 +1,4 @@
-Is there a motivation for the way the invariant construct in equation (1.1)?  And is the invariant construct always zero? As we know velocity is $dx/dt = v$, with both $x$ and $v$ being 3-d vectors. If we make $v = c$, the speed of light, then $dx = dt$ when $c=1$, then square on both sides and move the spacial coordinates to the right hand side, do we not get zero for (1.1)? 
+Is there a motivation for the invariant construct in equation (1.1)?  And is the invariant construct always zero? As we know velocity is $dx/dt = v$, with both $x$ and $v$ being 3-d vectors. If we make $v = c$, the speed of light, then $dx = dt$ when $c=1$, then square on both sides and move the spacial coordinates to the right hand side, do we not get zero for (1.1)? 
 
 ---
 

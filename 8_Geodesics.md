@@ -3,7 +3,7 @@ Section 8 is where the geometric machinery of Sections 6–7 turns into physics:
 1. Building the curve step by step
 
 Parameterize a world line $x^\mu(\tau)$ with tangent vector $u^\mu = \frac{dx^\mu}{d\tau}$. Starting from an initial point $x^{\mu}$ and initial direction $u^{\mu}$:
-1. Step to $x^\mu + u^\mu\, d\tau$.
+1. Step to $x^\mu + u^\mu d\tau$.
 2. Parallel-displace $u^{\mu}$ to that new point so it points in the "same" direction.
 3. Step again along the new $u^{\mu}$, and repeat.
 Because parallel displacement preserves vector length (proved in Section 7), $`u^{\mu}u_{\mu}`$ stays constant along the entire track. That divides geodesics into three permanent classes:
@@ -16,7 +16,7 @@ Because parallel displacement preserves vector length (proved in Section 7), $`u
 For a general vector field $B^\nu(x(\tau))$ to be parallel-displaced along $dx^{\sigma}$, its actual change along the path must equal the parallel-transport change from (7.11):
 
 $$
-dB^{\nu}=-\Gamma ^{\nu}{}_{\mu \sigma}B^{\mu}\,dx^{\sigma}
+dB^{\nu}=-\Gamma ^{\nu}{}_{\mu \sigma}B^{\mu}dx^{\sigma}
 $$
 
 Set $B^\nu = u^\nu = \frac{dx^\nu}{d\tau}$ and $dx^\sigma = u^\sigma\, d\tau = \frac{dx^\sigma}{d\tau}\, d\tau$, then divide by $d\tau$:
@@ -54,8 +54,6 @@ Dirac ends Section 8 with two postulates:
 • Free massive particles follow timelike geodesics (8.4).
 • Light rays follow null geodesics (8.2).
 Look at what happened to gravity: there is no gravitational force term on the right-hand side of (8.4). In locally flat coordinates where $`\Gamma^\nu{}_{\mu\sigma} = 0`$, (8.4) collapses to $\frac{d^2 x^\nu}{ds^2} = 0$ (uniform straight-line motion). In curved spacetime or accelerated coordinates, $`-\Gamma^\nu{}_{\mu\sigma} v^\mu v^\sigma`$ produces the apparent acceleration—so gravity is absorbed completely into the geometry of the path.
-Would you like to:
-Check the Newtonian limit of (8.4) (seeing how $`\Gamma^i{}_{00} \approx -\frac{1}{2}\partial_i g_{00}`$ recovers $\mathbf{a} = -\nabla\Phi$)See why a nonlinear reparameterization $\tau \to \lambda(\tau)$ adds a nonzero right-hand side to (8.2)Move to Section 9 when you upload the next scan (where Dirac shows geodesics also maximize proper time via the variational principle)
 
 ---
 

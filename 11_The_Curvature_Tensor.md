@@ -1,4 +1,4 @@
-In Section 11, Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) extracts the Riemann curvature tensor $`R^\beta{}_{\nu\rho\sigma}`$ from a single question: what happens when you take two covariant derivatives in different orders? [1]
+In Section 11, Dirac extracts the Riemann curvature tensor $`R^\beta{}_{\nu\rho\sigma}`$ from a single question: what happens when you take two covariant derivatives in different orders? [1]
 
 1. Scalars Commute, Vectors Do Not
 
@@ -51,7 +51,7 @@ $$
 R_{\mu \nu \rho \sigma}=\frac{1}{2}(g_{\mu \sigma ,\nu \rho}-g_{\nu \sigma ,\mu \rho}-g_{\mu \rho ,\nu \sigma}+g_{\nu \rho ,\mu \sigma})+\Gamma _{\beta \mu \sigma}\Gamma ^{\beta}{}_{\nu \rho}-\Gamma _{\beta \mu \rho}\Gamma ^{\beta}{}_{\nu \sigma}\qquad \text{(11.6)}
 $$
 
-From (11.3) and (11.6), Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) reads off four algebraic symmetries: [1]
+From (11.3) and (11.6), Dirac reads off four algebraic symmetries: [1]
 1. Antisymmetric in the last pair (11.4): $`R_{\mu\nu\rho\sigma} = -R_{\mu\nu\sigma\rho}`$
 2. Antisymmetric in the first pair (11.7): $`R_{\mu\nu\rho\sigma} = -R_{\nu\mu\rho\sigma}`$
 3. Pair-exchange symmetry (11.8): $`R_{\mu\nu\rho\sigma} = R_{\rho\sigma\mu\nu}`$
@@ -60,7 +60,7 @@ These symmetries slash the $256$ components down to just $20$ independent compon
 
 Watch Out for Sign Conventions!
 
-Compare Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist)'s (11.3) carefully if you cross-check with modern textbooks (like Misner–Thorne–Wheeler, Carroll, or Tong):
+Compare Dirac's (11.3) carefully if you cross-check with modern textbooks (like Misner–Thorne–Wheeler, Carroll, or Tong):
 • Dirac defines $`A_{\nu:\rho:\sigma} - A_{\nu:\sigma:\rho} = +A_\beta R^\beta{}_{\nu\rho\sigma}`$, which puts $`\Gamma^\beta{}_{\nu\sigma,\rho} - \Gamma^\beta{}_{\nu\rho,\sigma}`$ first.
 • Many modern books define the commutator with the opposite index order ($``[\nabla_\rho, \nabla_\sigma] A_\nu = -R^\beta{}_{\nu\rho\sigma} A_\beta``$), flipping the overall sign of $`R^\beta{}_{\nu\rho\sigma}`$. Always keep track of which convention a formula uses before contracting into the Ricci tensor $`R_{\mu \nu}`$. [1]
 

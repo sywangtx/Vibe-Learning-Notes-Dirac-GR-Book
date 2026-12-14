@@ -1,4 +1,4 @@
-In Section 10, Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) solves a fundamental problem: ordinary partial derivatives of vectors and tensors are not tensors because subtracting vectors at neighboring points compares objects sitting in different local coordinate frames. By subtracting the parallel-displaced vector instead, he defines the covariant derivative, denoted with a colon (:), which restores tensor transformation laws.
+In Section 10, Dirac solves a fundamental problem: ordinary partial derivatives of vectors and tensors are not tensors because subtracting vectors at neighboring points compares objects sitting in different local coordinate frames. By subtracting the parallel-displaced vector instead, he defines the covariant derivative, denoted with a colon (:), which restores tensor transformation laws.
 
 1. Why Ordinary Differentiation Fails
 
@@ -24,7 +24,7 @@ $$
 A_{\mu :\nu}=A_{\mu ,\nu}-\Gamma ^{\alpha}{}_{\mu \nu}A_{\alpha}\qquad \text{(10.1)}
 $$
 
-For a contravariant vector $A^{\mu}$, Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) enforces the standard product rule on the scalar $`A^{\mu}B_{\mu}`$ (using $`(A^\mu B_\mu)_{:\sigma} = (A^\mu B_\mu)_{,\sigma}`$) and uses (10.1) to isolate $`A^\mu{}_{:\sigma}`$ (10.7):
+For a contravariant vector $A^{\mu}$, Dirac enforces the standard product rule on the scalar $`A^{\mu}B_{\mu}`$ (using $`(A^\mu B_\mu)_{:\sigma} = (A^\mu B_\mu)_{,\sigma}`$) and uses (10.1) to isolate $`A^\mu{}_{:\sigma}`$ (10.7):
 
 $$
 A^{\mu}{}_{:\sigma}=A^{\mu}{}_{,\sigma}+\Gamma ^{\mu}{}_{\alpha \sigma}A^{\alpha}\qquad \text{(10.7)}
@@ -34,7 +34,7 @@ $$
 
 3. General Rule for Higher-Rank Tensors & Product Law
 
-Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) generalizes (10.1) and (10.7) to any tensor using two rules:
+Dirac generalizes (10.1) and (10.7) to any tensor using two rules:
 • One $\Gamma$ term per index: Start with the ordinary partial derivative, then add $+\Gamma$ for every upstairs index and $-\Gamma$ for every downstairs index, matching free and dummy indices consistently:
 
 $$
@@ -61,7 +61,7 @@ which vanishes identically by (7.6). Because $`g_{\mu \nu}`$ (and similarly $g^{
 
 5. Physical Payoff: Minimal Coupling
 
-Because physical laws must hold in all coordinate systems, they must be written as tensor equations. Dirac (https://www.google.com/search?kgmid=%2Fm%2F065wt&q=Paul+Dirac+Theoretical+physicist) states the recipe for moving from flat-space special relativity to curved spacetime (or even curvilinear coordinates in flat space): replace every ordinary comma derivative (,) with a covariant colon derivative (:).
+Because physical laws must hold in all coordinate systems, they must be written as tensor equations. Dirac states the recipe for moving from flat-space special relativity to curved spacetime (or even curvilinear coordinates in flat space): replace every ordinary comma derivative (,) with a covariant colon derivative (:).
 For example, the flat-space scalar wave (d'Alembert) equation $`\square V = \eta^{\mu\nu} V_{,\mu\nu} = 0`$ becomes (10.9):
 
 $$
